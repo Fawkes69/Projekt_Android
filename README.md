@@ -1,0 +1,1 @@
+Jebać psy jarać towar
